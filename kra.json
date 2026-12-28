@@ -1,0 +1,28 @@
+{
+    "name": "kra",
+    "version": "1.0.0",
+    "description": "Krita and OpenRaster demultiplexer (KRA, ORA)",
+    "filters": [
+        "kradmx"
+    ],
+    "help": "This filter opens the drawings of Krita (.kra) and OpenRaster (.ora) and outputs the picture of all their layers together, which is a PNG file, for its decoder. Of Sketch and Procreate files, it gives the preview.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/kra",
+    "filter_source": {
+        "kradmx": "dmx_kra.c"
+    },
+    "extension": {
+        "kra": "image",
+        "ora": "image",
+        "sketch": "image",
+        "procreate": "image"
+    },
+    "using": ["mm_solver_minimal_1.0.1", "mm_solver_minimal_1.0.8", "mm_solver_minimal_1.0.9", "mm_solver_1.0.1", "mm_solver_1.0.2", "mm_solver_1.0.3", "mm_solver_1.0.4", "mm_solver_1.0.5", "mm_solver_1.0.6", "mm_solver_1.0.7", "mm_solver_1.0.8", "mm_solver_1.0.9", "mm_solver_1.0.17", "mm_solver_1.0.18", "mm_solver_1.0.19"],
+    "patents": {
+        "status": "royalty-free",
+        "note": "ZIP is an open format, OpenRaster an open specification and Krita open source. The picture is decoded by another filter",
+        "checked": "2026-12-28"
+    }
+}
